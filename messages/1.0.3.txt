@@ -1,0 +1,6 @@
+SublimeLinter-contrib-flog 1.0.3
+--------------------------------
+
+- Keep Windows drive letters in Flog filenames (by @XiaXiang325) https://github.com/icnagy/SublimeLinter-contrib-flog/pull/4
+
+https://github.com/icnagy/SublimeLinter-contrib-flog
