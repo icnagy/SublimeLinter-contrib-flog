@@ -12,7 +12,8 @@ class Flog(RubyLinter):
 
     cmd = ('${executable}', '${args}', '${temp_file}')
     regex = (
-        r'\s*(?P<message>[\d\.]+):[^/]+(?P<filename>.+):(?P<line>\d+)-(?P<end_line>\d+)'
+        r'\s*(?P<message>[\d\.]+):[ \t]+\S+[ \t]+'
+        r'(?P<filename>.+):(?P<line>\d+)-(?P<end_line>\d+)'
     )
     tempfile_suffix = 'rb'
 
